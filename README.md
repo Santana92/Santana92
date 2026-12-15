@@ -51,15 +51,16 @@ Projeto integrador desenvolvido em equipe na UTFPR, voltado à gestão de projet
 [![Arthemis](https://img.shields.io/badge/Ver_repositório-Arthemis-181717?style=flat-square&logo=github)](https://github.com/yuriigu/arthemis)
 [![Contribuições](https://img.shields.io/badge/Minhas_contribuições-Pull_Requests-238636?style=flat-square&logo=github)](https://github.com/yuriigu/arthemis/pulls?q=is%3Apr+author%3ASantana92)
 
-### [SimulAi](https://github.com/Santana92/SimulAi)
+### [SimulAi](https://github.com/VituRamos/Desenvolvimento-Web)
 
-Aplicação web educacional voltada à resolução de questões e ao aprendizado com auxílio de inteligência artificial.
+Projeto acadêmico desenvolvido em equipe, voltado à resolução de questões e ao aprendizado com auxílio de inteligência artificial.
 
 O projeto utiliza React no frontend, Python e FastAPI no backend, além da integração com APIs externas para obtenção de questões e geração de feedback.
 
-**Tecnologias:** JavaScript, React, Vite, Python, FastAPI e integração de APIs.
+**Tecnologias do projeto:** JavaScript, React, Vite, Python, FastAPI e integração de APIs.
 
-[![SimulAi](https://img.shields.io/badge/Ver_repositório-SimulAi-181717?style=flat-square&logo=github)](https://github.com/Santana92/SimulAi)
+[![SimulAi](https://img.shields.io/badge/Ver_repositório-SimulAi-181717?style=flat-square&logo=github)](https://github.com/VituRamos/Desenvolvimento-Web)
+[![Contribuições](https://img.shields.io/badge/Minhas_contribuições-Commits-238636?style=flat-square&logo=github)](https://github.com/VituRamos/Desenvolvimento-Web/commits/main/?author=Santana92)
 
 ## Conhecimentos acadêmicos
 
